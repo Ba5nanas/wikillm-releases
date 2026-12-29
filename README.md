@@ -7,7 +7,7 @@
 | โปรแกรม | ระบบ | ดาวน์โหลด | ตรวจสอบไฟล์ |
 | --- | --- | --- | --- |
 | WikiLLM Desktop · Preview 6 | macOS 15+ · Apple Silicon / Intel | [Universal DMG](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.1-macOS-Universal-preview-6.dmg) | [SHA-256](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.1-macOS-Universal-preview-6.dmg.sha256) |
-| WikiLLM Desktop · Preview 5 | Windows x64 | [EXE แบบพกพา](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.1-Windows-x64-preview-5.exe) | [SHA-256](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.1-Windows-x64-preview-5.exe.sha256) |
+| WikiLLM Desktop · Preview 6 | Windows x64 | [EXE แบบพกพา](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.1-Windows-x64-preview-6.exe) | [SHA-256](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.1-Windows-x64-preview-6.exe.sha256) |
 | WikiLLM Handoff 0.1.1 สำหรับ Codex | macOS 15+ · Apple Silicon / Intel | [Universal DMG](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-Handoff-0.1.1-macOS-Universal.dmg) | [SHA-256](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-Handoff-0.1.1-macOS-Universal.dmg.sha256) |
 
 หากต้องการใช้ WikiLLM อย่างเดียว ให้ดาวน์โหลด **Desktop** ตามระบบที่ใช้ ส่วน **Handoff** เป็นปลั๊กอินเสริมสำหรับบันทึกงานจาก Codex แล้วกลับมาทำต่อในแชตใหม่
@@ -17,7 +17,7 @@
 ## ติดตั้ง Desktop
 
 - **Mac** เปิด DMG แล้วลาก `WikiLLM.app` ไปที่ **Applications** จากนั้นเปิดแอปจากโฟลเดอร์นั้น ไม่ต้องติดตั้ง Xcode หากใช้ Intel ต้องรองรับ x86-64-v3
-- **Windows** เปิด `WikiLLM-0.1.1-Windows-x64-preview-5.exe` ได้โดยตรง รุ่นนี้รองรับทั้ง Local และ Sync
+- **Windows** เปิด `WikiLLM-0.1.1-Windows-x64-preview-6.exe` ได้โดยตรง รุ่นนี้รองรับทั้ง Local และ Sync
 
 > แอป Mac ทั้งสองตัวลงนามแบบ ad hoc ยังไม่ผ่าน Apple notarization และยังไม่ได้ทดสอบบน Mac จริง Gatekeeper อาจบล็อกการเปิดแอป ส่วนไฟล์ Windows ยังไม่มีลายเซ็นดิจิทัล จึงอาจมีคำเตือนเมื่อเปิดครั้งแรก
 
@@ -33,8 +33,9 @@
 
 ### การจำบัญชี Sync
 
-- **Mac Preview 6** หลังอัปเกรดจาก Preview 5 ให้ลงชื่อเข้าใช้อีกครั้ง **Remember me on this device** เปิดไว้เป็นค่าเริ่มต้น แอปเก็บคีย์ใน Keychain และตรวจสอบกับเซิร์ฟเวอร์เมื่อเปิดครั้งถัดไป หากใช้เครื่องร่วมกันให้เลือก **Off** ก่อนลงชื่อเข้าใช้
-- **Windows Preview 5** จำชื่อผู้ใช้ไว้ แต่ต้องใส่คีย์อีกครั้งเมื่อเปิดแอปใหม่
+หลังอัปเกรดจาก Preview 5 ให้ลงชื่อเข้าใช้ Sync อีกครั้ง **Remember me on this device** เปิดไว้เป็นค่าเริ่มต้น เมื่อเปิดแอปครั้งถัดไป Preview 6 จะใช้คีย์จาก **Windows Credential Manager** บน Windows หรือ **Keychain** บน Mac เพื่อลงชื่อเข้าใช้กับเซิร์ฟเวอร์อัตโนมัติ
+
+หากใช้เครื่องร่วมกัน ให้เลือก **Off** ก่อนกด **Sign in**
 
 **Sign out** ล้างข้อมูลเข้าสู่ระบบที่บันทึกไว้ สำเนาโน้ตของบัญชียังอยู่ในเครื่อง
 
@@ -55,6 +56,6 @@ Handoff เก็บคีย์ใน Keychain แยกจาก Desktop ห�
 
 ## English quick start
 
-Use the download table above for **macOS Preview 6** or **Windows x64 Preview 5**. Choose **Local** to open a Markdown folder or **Sync** to sign in. Mac Preview 6 can remember your key in Keychain. Windows Preview 5 asks for it on each launch. The optional **Handoff** plugin connects Codex to your account separately.
+Use the download table above for **Preview 6** on macOS or Windows x64. Choose **Local** to open a Markdown folder or **Sync** to sign in. After upgrading from Preview 5, sign in once with **Remember me on this device** enabled. Preview 6 saves your key in Windows Credential Manager or macOS Keychain. The optional **Handoff** plugin connects Codex to your account separately.
 
 [Latest release](https://github.com/Ba5nanas/wikillm-releases/releases/latest) · [MIT license](LICENSE)
