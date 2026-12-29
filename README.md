@@ -1,6 +1,21 @@
 # WikiLLM Desktop
 
-จัดการและแก้ไขคลังโน้ต Markdown บน Windows x64 แบบออฟไลน์ เปิดใช้ได้โดยไม่ต้องรัน Kiri หรือเปิดพอร์ต
+จัดการคลังโน้ต Markdown บน macOS และ Windows x64 ใช้ Local แบบออฟไลน์ หรือเลือก Sync ในรุ่น Preview เพื่อเชื่อมกับเซิร์ฟเวอร์
+
+## ดาวน์โหลดสำหรับ Mac
+
+รองรับ macOS 15 ขึ้นไป บน Apple Silicon และ Intel ที่รองรับ x86-64-v3 ไม่ต้องติดตั้ง Xcode
+
+| โปรแกรม | ดาวน์โหลด | ตรวจสอบไฟล์ |
+| --- | --- | --- |
+| WikiLLM Desktop Preview 6 | [Universal DMG](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.1-macOS-Universal-preview-6.dmg) | [SHA-256](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.1-macOS-Universal-preview-6.dmg.sha256) |
+| WikiLLM Handoff 0.1.1 สำหรับ Codex | [Universal DMG](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-Handoff-0.1.1-macOS-Universal.dmg) | [SHA-256](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-Handoff-0.1.1-macOS-Universal.dmg.sha256) |
+
+**Desktop** เปิด DMG แล้วลาก WikiLLM.app ไปที่ Applications เลือก **Local** เพื่อเปิดโฟลเดอร์ หรือ **Sync** เพื่อลงชื่อเข้าใช้ หากย้ายจาก Preview 5 ให้ลงชื่อเข้าใช้อีกครั้ง เปิด **Remember me on this device** เพื่อเก็บคีย์ใน Keychain และลงชื่อเข้าใช้อัตโนมัติครั้งถัดไป
+
+**Handoff** ต้องมี Codex ที่รองรับ `codex plugin` เปิด WikiLLM-Handoff.app ใน DMG แล้วกด **Install for Codex** เริ่มแชตใหม่ใน Codex เมื่อต้องการผูกบัญชีให้เปิด WikiLLM Handoff ใน ~/Applications แล้วกด **Connect account** บัญชีนี้แยกจาก Desktop
+
+ทั้งสองแอปลงนามแบบ ad hoc ยังไม่ผ่าน Apple notarization และยังไม่ได้ทดสอบบน Mac จริง Gatekeeper อาจบล็อกการเปิดแอป
 
 ## ดาวน์โหลดสำหรับ Windows x64
 
