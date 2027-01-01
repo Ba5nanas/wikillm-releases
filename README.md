@@ -4,16 +4,47 @@
 
 ## ดาวน์โหลด
 
+[ดูวิดีโอสาธิต 50 วินาทีบน nuddev.com](https://nuddev.com/showcase/wikillm-0.1.4.mp4) · คำอธิบายบนจอเป็นภาษาอังกฤษ ไม่มีเสียง
+
 | โปรแกรม | ระบบ | ดาวน์โหลด | ตรวจสอบไฟล์ |
 | --- | --- | --- | --- |
-| WikiLLM Desktop · 0.1.3 | macOS 15+ · Apple Silicon / Intel | [Universal DMG](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.3-macOS-Universal.dmg) | [SHA-256](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.3-macOS-Universal.dmg.sha256) |
-| WikiLLM Desktop · 0.1.3 | Windows x64 | [EXE แบบพกพา](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.3-Windows-x64.exe) | [SHA-256](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.3-Windows-x64.exe.sha256) |
+| WikiLLM Desktop · 0.1.4 | macOS 15+ · Apple Silicon / Intel x86-64-v3 | [Universal DMG](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.4-macOS-Universal.dmg) | [SHA-256](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.4-macOS-Universal.dmg.sha256) |
+| WikiLLM Desktop · 0.1.4 | Windows x64 | [EXE แบบพกพา](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.4-Windows-x64.exe) | [SHA-256](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.4-Windows-x64.exe.sha256) |
 
 **เลือกไฟล์เดียวตามระบบที่ใช้** Desktop มี Handoff สำหรับ Codex และ Claude Code ในตัวแล้ว
 
-[ตรวจสอบ SHA-256 ทั้งสองไฟล์](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/SHA256SUMS-0.1.3.txt) · [Release และไฟล์รุ่นก่อนหน้า](https://github.com/Ba5nanas/wikillm-releases/releases/tag/desktop-v0.1.1)
+[ตรวจสอบ SHA-256 ทั้งสองไฟล์](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/SHA256SUMS-0.1.4.txt) · [Release และไฟล์รุ่นก่อนหน้า](https://github.com/Ba5nanas/wikillm-releases/releases/tag/desktop-v0.1.1)
 
-## มีอะไรใหม่ใน 0.1.3
+## มีอะไรใหม่ใน 0.1.4
+
+- **โค้ดใน Markdown** ในโหมด Blocks พิมพ์ backtick สามตัวตามด้วยชื่อภาษา เช่น `json`, `ts` หรือ `python` แล้วกด Enter แอปจะเติมบรรทัดปิดให้ ในหน้าอ่านและ Preview มีสีไวยากรณ์เบื้องต้นสำหรับ 30 ภาษาและรูปแบบไฟล์
+- **Mermaid** ดู flowchart และ sequence diagram พื้นฐานในโน้ต กด **Code** เพื่อดูซอร์ส หรือ **Diagram** เพื่อกลับมาดูภาพ ถ้ารูปแบบไม่รองรับ แอปจะแสดงซอร์สไว้
+- **แท็บโน้ต** แท็บเรียงชิดซ้ายและปรับจำนวนตามความกว้างหน้าต่าง ปิดแท็บด้านซ้ายแล้วโน้ตที่กำลังอ่านยังเปิดอยู่ ใช้ **Split** เพื่อเทียบสองโน้ต
+
+### ลองกับโน้ตของคุณ
+
+คัดลอกตัวอย่างนี้ไปวางในโหมด **Markdown** แล้วกด **Preview** เพื่อดูสีของ JSON และแผนภาพ Mermaid
+
+````markdown
+```json
+{
+  "channel": "preview",
+  "users": 120,
+  "notify": true
+}
+```
+
+```mermaid
+flowchart LR
+  A[Draft] --> B{Approved?}
+  B -->|Yes| C[Publish]
+  B -->|No| D[Review]
+```
+````
+
+บรรทัดที่ยาวมากหรือภาษาที่ไม่รู้จักอาจแสดงเป็นข้อความสีเดียว เนื้อหา Markdown ต้นฉบับยังอยู่ครบ
+
+## นำเข้าแชตและใช้งาน Handoff
 
 - **Codex chats** เปิดโฟลเดอร์ Local แล้วเลือกแชตจากแถบซ้าย กด **Exclude** เพื่อตัดข้อความที่ไม่ต้องการ จากนั้นกด **Create draft** ตรวจเนื้อหา ตั้งชื่อ และกด **Save** เพื่อสร้างไฟล์ Markdown
 - **Editor** แจ้งเตือนเมื่อไม่ได้ใส่ชื่อ ชื่อซ้ำ หรือใช้ชื่อไฟล์ไม่ได้ ถ้ามีการแก้ไขที่ยังไม่ได้บันทึก แอปจะถามก่อนเปลี่ยนหน้าหรือปิดหน้าต่าง กด **Keep editing** หรือ Esc เพื่อกลับไปเขียนต่อ
@@ -41,7 +72,9 @@
 
 ## English quick start
 
-Download WikiLLM Desktop **0.1.3** for Windows x64 or macOS 15+ (Apple Silicon or Intel x86-64-v3). Choose **Local** to work offline or **Sync** to sign in. In Local mode, choose **Codex chats → Create draft** to review a local conversation before saving it as Markdown. Use **Workspace → Handoff** to manage the Codex and Claude Code plugins.
+[Watch the 50-second demo](https://nuddev.com/showcase/wikillm-0.1.4.mp4). In Blocks, type three backticks followed by a language name and press Enter. Preview shows basic syntax highlighting and supported Mermaid flowcharts and sequence diagrams. Use **Code** and **Diagram** to switch views.
+
+Download WikiLLM Desktop **0.1.4** for Windows x64 or macOS 15+ (Apple Silicon or Intel x86-64-v3). Choose **Local** to work offline or **Sync** to sign in. In Local mode, choose **Codex chats → Create draft** to review a local conversation before saving it as Markdown. Use **Workspace → Handoff** to manage the Codex and Claude Code plugins.
 
 The Windows executable is unsigned. The Mac app is ad hoc signed, has not been notarized by Apple and has not been tested on Mac hardware.
 
