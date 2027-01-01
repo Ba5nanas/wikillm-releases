@@ -4,26 +4,26 @@
 
 ## ดาวน์โหลด
 
-[ดูวิดีโอสาธิต 50 วินาทีบน nuddev.com](https://nuddev.com/showcase/wikillm-0.1.5.mp4) · คำอธิบายบนจอเป็นภาษาอังกฤษ ไม่มีเสียง
+[ดูวิดีโอสาธิต 50 วินาทีบน nuddev.com](https://nuddev.com/showcase/wikillm-0.1.6.mp4) · คำอธิบายบนจอเป็นภาษาอังกฤษ ไม่มีเสียง
 
 | โปรแกรม | ระบบ | ดาวน์โหลด | ตรวจสอบไฟล์ |
 | --- | --- | --- | --- |
-| WikiLLM Desktop · 0.1.5 | macOS 15+ · Apple Silicon / Intel x86-64-v3 | [Universal DMG](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.5-macOS-Universal.dmg) | [SHA-256](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.5-macOS-Universal.dmg.sha256) |
-| WikiLLM Desktop · 0.1.5 | Windows x64 | [EXE แบบพกพา](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.5-Windows-x64.exe) | [SHA-256](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.5-Windows-x64.exe.sha256) |
+| WikiLLM Desktop · 0.1.6 | macOS 15+ · Apple Silicon / Intel x86-64-v3 | [Universal DMG](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.6-macOS-Universal.dmg) | [SHA-256](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.6-macOS-Universal.dmg.sha256) |
+| WikiLLM Desktop · 0.1.6 | Windows x64 | [EXE แบบพกพา](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.6-Windows-x64.exe) | [SHA-256](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/WikiLLM-0.1.6-Windows-x64.exe.sha256) |
 
 **เลือกไฟล์เดียวตามระบบที่ใช้** Desktop มี Handoff สำหรับ Codex และ Claude Code ในตัวแล้ว
 
-[ตรวจสอบ SHA-256 ทั้งสองไฟล์](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/SHA256SUMS-0.1.5.txt) · [Release และไฟล์รุ่นก่อนหน้า](https://github.com/Ba5nanas/wikillm-releases/releases/tag/desktop-v0.1.1)
+[ตรวจสอบ SHA-256 ทั้งสองไฟล์](https://github.com/Ba5nanas/wikillm-releases/releases/download/desktop-v0.1.1/SHA256SUMS-0.1.6.txt) · [Release และไฟล์รุ่นก่อนหน้า](https://github.com/Ba5nanas/wikillm-releases/releases/tag/desktop-v0.1.1)
 
-## มีอะไรใหม่ใน 0.1.5
+## มีอะไรใหม่ใน 0.1.6
 
-- **บล็อกโค้ดในหน้าแก้ไข** พิมพ์ backtick สามตัวตามด้วยชื่อภาษา เช่น `json`, `ts` หรือ `python` แล้วกด Enter ในโหมด **Blocks** โค้ดทั้งชุดจะอยู่ในกรอบเดียวพร้อมชื่อภาษา เลขบรรทัด และสีไวยากรณ์เบื้องต้น กด **+** ด้านซ้ายเพื่อเขียนต่อใต้บล็อก หรือสลับไป **Markdown** เพื่อแก้เครื่องหมายเปิดปิดและชื่อภาษา
-- **Mermaid** ดู flowchart และ sequence diagram พื้นฐานในโน้ต กด **Code** เพื่อดูซอร์ส หรือ **Diagram** เพื่อกลับมาดูภาพ ถ้ารูปแบบไม่รองรับ แอปจะแสดงซอร์สไว้
-- **แท็บโน้ต** แท็บเรียงชิดซ้ายและปรับจำนวนตามความกว้างหน้าต่าง ปิดแท็บด้านซ้ายแล้วโน้ตที่กำลังอ่านยังเปิดอยู่ ใช้ **Split** เพื่อเทียบสองโน้ต
+- **เลือกภาษาในบล็อก** กดชื่อภาษาที่มุมซ้ายบนในโหมด **Blocks** แล้วค้นหาด้วยชื่อหรือคำย่อ เช่น `ts`, `py` หรือ `json` เลือกได้ 30 ภาษาและรูปแบบไฟล์ รวมถึง **Plain text** อีกหนึ่งตัวเลือก เปลี่ยนแล้วสีไวยากรณ์จะอัปเดตทันที กด **Undo** เพื่อกลับไปใช้ภาษาเดิม
+- **Copy** กดที่มุมขวาบนของบล็อกในหน้าแก้ไข **Preview** หรือหน้าอ่าน เพื่อคัดลอกเฉพาะโค้ดพร้อมย่อหน้าและบรรทัดว่าง เลขบรรทัดและเครื่องหมายเปิดปิดบล็อกจะไม่ติดไปด้วย เมื่อคัดลอกสำเร็จ ปุ่มจะแสดง **Copied**
+- **Mermaid** กด **Copy** บนแผนภาพเพื่อคัดลอกซอร์สได้ทันที หรือกด **Code** เพื่อดูซอร์ส แล้วกด **Diagram** เพื่อกลับไปดูแผนภาพ
 
 ### ลองกับโน้ตของคุณ
 
-คัดลอกตัวอย่างทั้งหมดไปวางในบรรทัดว่างของ **Blocks** จะเห็นกรอบ JSON และ Mermaid แยกกัน กด **Preview** เพื่อดูแผนภาพ
+คัดลอกตัวอย่างทั้งหมดไปวางในบรรทัดว่างของ **Blocks** จะเห็นกรอบ JSON และ Mermaid แยกกัน ลองกด **Copy** ที่บล็อก JSON แล้ววางในไฟล์ข้อความ จากนั้นกด **Preview** เพื่อดูแผนภาพ Mermaid
 
 ````markdown
 ```json
@@ -72,9 +72,9 @@ flowchart LR
 
 ## English quick start
 
-[Watch the 50-second demo](https://nuddev.com/showcase/wikillm-0.1.5.mp4). In Blocks, type three backticks followed by a language name and press Enter. Paste your code into a single numbered block with syntax highlighting. Select **+** beside the block to continue below it. Switch to **Markdown** to edit the language or delimiters. Preview supports Mermaid flowcharts and sequence diagrams. Use **Code** and **Diagram** to switch views.
+[Watch the 50-second demo](https://nuddev.com/showcase/wikillm-0.1.6.mp4). In **Blocks**, type three backticks and press Enter. Paste your code, click **Plain text**, then search for a language such as `json` or `ts`. Press Enter to apply the first result. Use **Copy** in the editor, Preview or reader to copy the code with indentation and blank lines intact. In a Mermaid diagram, **Copy** copies the diagram source.
 
-Download WikiLLM Desktop **0.1.5** for Windows x64 or macOS 15+ (Apple Silicon or Intel x86-64-v3). Choose **Local** to work offline or **Sync** to sign in. In Local mode, choose **Codex chats → Create draft** to review a local conversation before saving it as Markdown. Use **Workspace → Handoff** to manage the Codex and Claude Code plugins.
+Download WikiLLM Desktop **0.1.6** for Windows x64 or macOS 15+ (Apple Silicon or Intel x86-64-v3). Choose **Local** to work offline or **Sync** to sign in. In Local mode, choose **Codex chats → Create draft** to review a local conversation before saving it as Markdown. Use **Workspace → Handoff** to manage the Codex and Claude Code plugins.
 
 The Windows executable is unsigned. The Mac app is ad hoc signed, has not been notarized by Apple and has not been tested on Mac hardware.
 
